@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>codnoz — 17yo developer · ethical hacker · cyber security enthusiast</title>
+<meta name="description" content="codnoz · 17 y/o developer, ethical hacker & cyber security enthusiast. Build · break · educate. Reach out on Telegram, GitHub, X or Instagram." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+<script src="https://unpkg.com/lenis@1.0.42/dist/lenis.min.js"></script>
+<link rel="icon" type="image/jpeg" href="codnoz-logo.jpg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!-- background -->
+<div class="grid-bg"></div>
+<div class="noise"></div>
+
+<!-- cursor -->
+<div class="cursor-ring"></div>
+<div class="cursor"></div>
+
+<!-- loader -->
+<div class="loader">
+  <div class="loader-mark">CODNOZ // BOOTING</div>
+  <div class="loader-bar"></div>
+</div>
+
+<!-- scroll progress -->
+<div class="scroll-progress"><div class="scroll-progress-bar"></div></div>
+
+<!-- nav -->
+<nav class="nav">
+  <a href="#" class="nav-logo">
+    <img src="codnoz-logo.jpg" alt="codnoz" class="brand-logo" style="width:38px;height:38px">
+    <span style="font-family:'JetBrains Mono',monospace;font-weight:700;font-size:17px">ethical<span style="color:var(--green);font-weight:700">codnoz</span></span>
+  </a>
+  <div class="nav-links">
+    <a href="#about">01 / About</a>
+    <a href="#stack">02 / Stack</a>
+    <a href="#bots">03 / Bots</a>
+    <a href="#contact">04 / Hire me</a>
+  </div>
+  <a href="https://t.me/codnoz" target="_blank" class="nav-cta"><span class="dot"></span>Available for work</a>
+</nav>
+
+<!-- hero -->
+<section class="hero">
+  <div class="hero-badge-row">
+    <img src="codnoz-logo.jpg" alt="codnoz">
+    <div class="txt">
+      <span class="top">// ethical codnoz</span>
+      <span class="bot">exploit. explain. educate.</span>
+    </div>
+    <span class="pill">17 Y/O</span>
+  </div>
+  <div class="hero-meta">
+    <span><span class="marker"></span>profile · 2026</span>
+    <span>developer + ethical hacker</span>
+    <span>shell · root@codnoz ~ #</span>
+  </div>
+  <h1 class="hero-title">
+    <span class="line"><span>I write code <em>&</em></span></span>
+    <span class="line"><span>break <em>everything else.</em></span></span>
+  </h1>
+  <p class="hero-sub">I'm <b>codnoz</b> — a 17-year-old <b>developer</b>, <b>ethical hacker</b> and <b>cyber security enthusiast</b>. I ship apps, build Telegram bots, hunt bugs and live in terminal windows. Build by day, break by night. <b>Available for freelance work right now.</b></p>
+  <div class="hero-tagline">EXPLOIT · EXPLAIN · EDUCATE</div>
+  <div class="hero-actions">
+    <a href="https://t.me/codnoz" target="_blank" class="btn btn-primary">Hire me · @codnoz <span class="arrow">→</span></a>
+    <a href="#stack" class="btn btn-ghost">See my tech stack <span class="arrow">↓</span></a>
+    <a href="https://github.com/ethicalcodnoz/ethicalcodnoz" target="_blank" class="btn btn-ghost">GitHub <span class="arrow">↗</span></a>
+  </div>
+  <div class="hero-cta-strip">For any work →<a href="https://t.me/codnoz" target="_blank">t.me/codnoz</a><span style="color:var(--line-2)">·</span><a href="https://x.com/EthicalCodnoz" target="_blank">x.com/EthicalCodnoz</a><span style="color:var(--line-2)">·</span><a href="https://instagram.com/ethicalcodnoz" target="_blank">@ethicalcodnoz</a></div>
+  <div class="hero-stats">
+    <div class="hs"><div class="v"><em>17</em></div><div class="l">Years young</div></div>
+    <div class="hs"><div class="v">5+</div><div class="l">Years coding</div></div>
+    <div class="hs"><div class="v">12k+</div><div class="l">Bot users</div></div>
+    <div class="hs"><div class="v"><em>30+</em></div><div class="l">Tech stacks</div></div>
+    <div class="hs"><div class="v">∞</div><div class="l">Late nights</div></div>
+  </div>
+  <div class="hero-side">
+    <div class="hs-card">
+      <div class="hs-head"><span>// status</span><span class="live">ONLINE</span></div>
+      <div class="hs-stamp">root@codnoz<br>~ #_</div>
+      <div class="hs-row"><span>Age</span><b>17</b></div>
+      <div class="hs-row"><span>Role</span><b>dev · hacker</b></div>
+      <div class="hs-row"><span>Stack</span><b>Py · TS · Bash</b></div>
+      <div class="hs-row"><span>DM</span><b>@codnoz</b></div>
+    </div>
+    <div class="hs-card">
+      <div class="hs-head"><span>// open for</span><span style="color:var(--green)">HIRE</span></div>
+      <div style="color:var(--ink);font-size:12px;line-height:1.55;margin:6px 0 10px">Bot dev · web apps · automation · OSINT · CTF help · security audits.</div>
+      <a href="https://t.me/codnoz" target="_blank" style="display:inline-flex;align-items:center;gap:8px;color:var(--green);font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.1em">DM @codnoz →</a>
+    </div>
+    <div class="hs-card">
+      <div class="hs-head"><span>// last push</span><span>github</span></div>
+      <div style="color:var(--ink);font-size:11px;font-family:'JetBrains Mono',monospace;line-height:1.6">
+        <div>$ git push origin main</div>
+        <div style="color:var(--green)">✓ recon-cli v0.4.2</div>
+        <div style="color:var(--muted)">→ ethicalcodnoz/ethicalcodnoz</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll"><div class="line"></div>SCROLL</div>
+</section>
+
+<!-- marquee -->
+<div class="marquee">
+  <div class="marquee-track">
+    <span><em>OSINT</em> <span class="star">✦</span> Recon <span class="star">✦</span> CTF <span class="star">✦</span> <em>Bug bounty</em> <span class="star">✦</span> Pentesting <span class="star">✦</span> Burp <span class="star">✦</span> <em>Ethical hacking</em> <span class="star">✦</span> Telegram Bots <span class="star">✦</span> Python <span class="star">✦</span> </span>
+    <span><em>OSINT</em> <span class="star">✦</span> Recon <span class="star">✦</span> CTF <span class="star">✦</span> <em>Bug bounty</em> <span class="star">✦</span> Pentesting <span class="star">✦</span> Burp <span class="star">✦</span> <em>Ethical hacking</em> <span class="star">✦</span> Telegram Bots <span class="star">✦</span> Python <span class="star">✦</span> </span>
+  </div>
+</div>
+
+<!-- about / bio -->
+<section id="about">
+  <div class="sec-num">01</div>
+  <div class="about-grid">
+    <div class="about-text reveal">
+      <div class="section-label">01 · whoami</div>
+      <h2 class="section-title">17. Developer. <em>Hacker.</em></h2>
+      <p>I started writing code at <b>12</b>. By 14 I was deep in CTFs and shipping production Telegram bots. Today, at <b>17</b>, I split my time between writing apps that ship and breaking apps that shouldn't.</p>
+      <p>By day: <b>full-stack development</b> — web apps, automation, AI integrations, Telegram bots. By night: <b>cyber security</b> — OSINT, recon, web exploitation, bug bounty hunting, malware analysis.</p>
+      <p>Self-taught, mostly nocturnal, always open to collaborate. If you've got a project that needs shipping — or a security audit that needs eyes — <a href="https://t.me/codnoz" target="_blank" style="color:var(--green);border-bottom:1px dotted">DM me on Telegram</a>.</p>
+      <div class="stats">
+        <div class="stat"><div class="num"><em><span class="count" data-to="17">0</span></em></div><div class="label">years old</div></div>
+        <div class="stat"><div class="num"><span class="count" data-to="5">0</span>+</div><div class="label">years coding</div></div>
+        <div class="stat"><div class="num"><span class="count" data-to="80">0</span>+</div><div class="label">CTF flags</div></div>
+        <div class="stat"><div class="num"><em><span class="count" data-to="30">0</span>+</em></div><div class="label">tech stacks</div></div>
+      </div>
+    </div>
+    <div class="about-card reveal">
+      <div style="display:flex;align-items:center;gap:14px;margin-bottom:18px">
+        <img src="codnoz-logo.jpg" alt="codnoz" class="brand-logo">
+        <div>
+          <div class="role" style="margin:0">// profile.json</div>
+          <h3 style="margin:2px 0 0">ethicalcodnoz</h3>
+        </div>
+      </div>
+      <div class="handle">@codnoz · t.me/codnoz</div>
+      <ul class="list">
+        <li><span>Alias</span><span>codnoz</span></li>
+        <li><span>Age</span><span>17</span></li>
+        <li><span>Role</span><span>Developer · ethical hacker</span></li>
+        <li><span>Stack</span><span>Python · TS · Go · Bash</span></li>
+        <li><span>Focus</span><span>Web · bots · OSINT · pentest</span></li>
+        <li><span>Status</span><span style="color:var(--green)">● open for hire</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- tech stack -->
+<section id="stack">
+  <div class="sec-num">02</div>
+  <div style="max-width:1280px;margin:0 auto">
+    <div class="reveal" style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:24px">
+      <div>
+        <div class="section-label">02 · tech stack</div>
+        <h2 class="section-title">Tools I <em>build & break</em> with.</h2>
+      </div>
+      <div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--muted);letter-spacing:.15em;text-transform:uppercase;text-align:right">
+        <div style="font-size:30px;color:var(--ink);letter-spacing:-.02em;font-family:'Space Grotesk',sans-serif;font-weight:300">30+ <span style="color:var(--green)">tools</span></div>
+        <div style="margin-top:6px">across 6 categories</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="techgrid-wrap">
+    <!-- Languages -->
+    <div class="tech-row reveal">
+      <div class="tech-row-label"><b>01 · languages</b><span class="count">08</span></div>
+      <div class="tech-grid">
+        <div class="tech-tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python"><span class="tname">Python</span></div>
+        <div class="tech-tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript"><span class="tname">JavaScript</span></div>
+        <div class="tech-tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript"><span class="tname">TypeScript</span></div>
+        <div class="tech-tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original-wordmark.svg" alt="Go"><span class="tname">Go</span></div>
+        <div class="tech-tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" alt="C"><span class="tname">C</span></div>
+        <div class="tech-tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" alt="Bash"><span class="tname">Bash</span></div>
+        <div class="tech-tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5"><span class="tname">HTML5</span></div>
+        <div class="tech-tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3"><span class="tname">CSS3</span></div>
+      </div>
+    </div>
+
+    <!-- Frameworks -->
+    <div class="tech-row reveal">
+      <div class="tech-row-label"><b>02 · frameworks & runtimes</b><span class="count">08</span></div>
+      <div class="tech-grid">
+        <div class="tech-tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React"><span class="tname">React</span></div>
+        <div class="tech-tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" alt="Next.js" style="filter:invert(1)"><span class="tname">Next.js</span></div>
+        <div class="tech-tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js"><span class="tname">Node.js</span></div>
+        <div class="tech-tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" alt="Express" style="filter:invert(1)"><span class="tname">Express</span></div>
+        <div class="tech-tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" alt="FastAPI"><span class="tname">FastAPI</span></div>
+        <div class="tech-tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original.svg" alt="Flask" style="filter:invert(1)"><span class="tname">Flask</span></div>
+        <div class="tech-tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" alt="TailwindCSS"><span class="tname">Tailwind</span></div>
+        <div class="tech-tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg" alt="Django" style="filter:invert(1)"><span class="tname">Django</span></div>
+      </div>
+    </div>
+
+    <!-- Databases -->
+    <div class="tech-row reveal">
+      <div class="tech-row-label"><b>03 · databases & data</b><span class="count">06</span></div>
+      <div class="tech-grid">
+        <div class="tech-tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL"><span class="tname">Postgres</span></div>
+        <div class="tech-tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" alt="MongoDB"><span class="tname">MongoDB</span></div>
+        <div class="tech-tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" alt="Redis"><span class="tname">Redis</span></div>
+        <div class="tech-tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" alt="SQLite"><span class="tname">SQLite</span></div>
+        <div class="tech-tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL"><span class="tname">MySQL</span></div>
+        <div class="tech-tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" alt="Supabase"><span class="tname">Supabase</span></div>
+      </div>
+    </div>
+
+    <!-- DevOps -->
+    <div class="tech-row reveal">
+      <div class="tech-row-label"><b>04 · devops & infra</b><span class="count">08</span></div>
+      <div class="tech-grid">
+        <div class="tech-tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker"><span class="tname">Docker</span></div>
+        <div class="tech-tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="Linux"><span class="tname">Linux</span></div>
+        <div class="tech-tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg" alt="Nginx"><span class="tname">Nginx</span></div>
+        <div class="tech-tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git"><span class="tname">Git</span></div>
+        <div class="tech-tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub" style="filter:invert(1)"><span class="tname">GitHub</span></div>
+        <div class="tech-tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cloudflare/cloudflare-original.svg" alt="Cloudflare"><span class="tname">Cloudflare</span></div>
+        <div class="tech-tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg" alt="Vercel" style="filter:invert(1)"><span class="tname">Vercel</span></div>
+        <div class="tech-tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" alt="AWS"><span class="tname">AWS</span></div>
+      </div>
+    </div>
+
+    <!-- Security tools -->
+    <div class="tech-row reveal">
+      <div class="tech-row-label"><b>05 · security · cyber arsenal</b><span class="count">07</span></div>
+      <div class="tech-grid">
+        <div class="tech-tile"><svg class="tech-svg" viewBox="0 0 24 24" fill="#557C94" width="32" height="32"><path d="M12.09 2C7.63 2 4 5.63 4 10.09c0 2.08.8 4.05 2.24 5.54l.05.05c.1.1.2.2.31.29l5.49 5.49 5.49-5.49c.11-.1.21-.19.31-.29l.05-.05A7.92 7.92 0 0 0 20.18 10.09C20.18 5.63 16.55 2 12.09 2zm0 10.89a2.98 2.98 0 1 1 0-5.96 2.98 2.98 0 0 1 0 5.96z"/></svg><span class="tname">Kali Linux</span></div>
+        <div class="tech-tile"><svg class="tech-svg" viewBox="0 0 24 24" fill="#ff6633" width="32" height="32"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9v-2h2v2zm4 0h-2v-2h2v2zm-2-4H9V7h2v5h2V7h2v5z"/></svg><span class="tname">Burp Suite</span></div>
+        <div class="tech-tile"><svg class="tech-svg" viewBox="0 0 24 24" fill="#1679A7" width="32" height="32"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41zM2 4h20v2H2V4zm0 14h20v2H2v-2z"/></svg><span class="tname">Wireshark</span></div>
+        <div class="tech-tile"><svg class="tech-svg" viewBox="0 0 24 24" fill="#2596CD" width="32" height="32"><path d="M3.5 3v18l8.5-4.5L20.5 21V3h-17zm2 2h13v13.27l-6.5-3.44L5.5 18.27V5z"/></svg><span class="tname">Metasploit</span></div>
+        <div class="tech-tile"><svg class="tech-svg" viewBox="0 0 24 24" fill="#fff" width="32" height="32"><circle cx="12" cy="12" r="3"/><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16z"/><path d="M12 6v2M12 16v2M6 12h2M16 12h2" stroke="#fff" stroke-width="1.5" fill="none"/></svg><span class="tname">Nmap</span></div>
+        <div class="tech-tile"><svg class="tech-svg" viewBox="0 0 24 24" fill="#fff" width="32" height="32"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 2.18l7 3.12v4.7c0 4.67-3.14 9.05-7 10.18-3.86-1.13-7-5.51-7-10.18V6.3l7-3.12z"/><path d="M10 14.5l-2-2L6.5 14l3.5 3.5 7-7-1.5-1.5z"/></svg><span class="tname">OWASP ZAP</span></div>
+        <div class="tech-tile"><svg class="tech-svg" viewBox="0 0 24 24" fill="#9fef00" width="32" height="32"><rect x="3" y="3" width="18" height="18" rx="2" fill="none" stroke="#9fef00" stroke-width="1.5"/><path d="M7 7h4v4H7zM13 7h4v4h-4zM7 13h4v4H7zM13 13h4v4h-4z" fill="#9fef00" opacity=".6"/></svg><span class="tname">HackTheBox</span></div>
+      </div>
+    </div>
+
+    <!-- Editor & misc -->
+    <div class="tech-row reveal">
+      <div class="tech-row-label"><b>06 · editors & misc</b><span class="count">06</span></div>
+      <div class="tech-grid">
+        <div class="tech-tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="VS Code"><span class="tname">VS Code</span></div>
+        <div class="tech-tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vim/vim-original.svg" alt="Vim"><span class="tname">Vim</span></div>
+        <div class="tech-tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" alt="Figma"><span class="tname">Figma</span></div>
+        <div class="tech-tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" alt="Postman"><span class="tname">Postman</span></div>
+        <div class="tech-tile"><svg class="tech-svg" viewBox="0 0 24 24" fill="#fff" width="32" height="32"><path d="M22.2 14.77a5.54 5.54 0 0 0-.48-4.56 5.67 5.67 0 0 0-6.09-2.73A5.57 5.57 0 0 0 11.48 5a5.67 5.67 0 0 0-5.41 3.95 5.54 5.54 0 0 0-3.7 2.68 5.67 5.67 0 0 0 .7 6.65 5.54 5.54 0 0 0 .48 4.56A5.67 5.67 0 0 0 9.64 25.57 5.57 5.57 0 0 0 13.8 28a5.67 5.67 0 0 0 5.41-3.95 5.54 5.54 0 0 0 3.7-2.68 5.67 5.67 0 0 0-.7-6.6z" transform="scale(0.72) translate(3,0)"/></svg><span class="tname">OpenAI</span></div>
+        <div class="tech-tile"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" alt="Firebase"><span class="tname">Firebase</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Work band -->
+  <div class="workband reveal">
+    <div class="workband-left">
+      <img src="codnoz-logo.jpg" alt="codnoz">
+      <div class="info">
+        <div class="l">Available · open for work</div>
+        <div class="t">Got a project? Let's <em>build it.</em></div>
+      </div>
+    </div>
+    <div class="workband-actions">
+      <a href="https://t.me/codnoz" target="_blank" class="btn-green">DM @codnoz on Telegram →</a>
+      <a href="https://x.com/EthicalCodnoz" target="_blank" class="btn-outline">@EthicalCodnoz on X ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- bots -->
+<section id="bots">
+  <div class="sec-num">03</div>
+  <div style="max-width:1280px;margin:0 auto">
+    <div class="reveal">
+      <div class="section-label">03 · my bots</div>
+      <h2 class="section-title">Telegram bots I <em>built & run.</em></h2>
+    </div>
+  </div>
+  <div class="bots-grid">
+    <a href="https://t.me/devilpro_1osintbot" target="_blank" class="bot-card reveal">
+      <div class="bot-icon">
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5">
+          <circle cx="20" cy="20" r="14" stroke-dasharray="2 3"/>
+          <circle cx="20" cy="20" r="8"/>
+          <circle cx="20" cy="20" r="2" fill="currentColor"/>
+          <path d="M20 4 L20 10 M20 30 L20 36 M4 20 L10 20 M30 20 L36 20" />
+        </svg>
+      </div>
+      <h4>DevilPro OSINT</h4>
+      <div class="handle">@devilpro_1osintbot</div>
+      <p>My flagship OSINT bot. Phone, email, username, leak correlation — built so researchers and curious minds can dig deeper, faster.</p>
+      <div class="features"><span>Phone lookup</span><span>Email recon</span><span>Breach data</span><span>Social maps</span></div>
+      <div class="launch">Open in Telegram <span class="arrow">↗</span></div>
+    </a>
+    <a href="https://t.me/codnozadsbot" target="_blank" class="bot-card reveal">
+      <div class="bot-icon">
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5">
+          <rect x="6" y="14" width="20" height="12" rx="1"/>
+          <path d="M26 14 L34 8 L34 32 L26 26 Z" fill="currentColor" stroke="none" opacity=".9"/>
+          <circle cx="12" cy="32" r="3"/>
+          <path d="M12 29 L12 14"/>
+        </svg>
+      </div>
+      <h4>Codnoz Ads</h4>
+      <div class="handle">@codnozadsbot</div>
+      <p>Automated ad broadcast for Telegram channels — schedule, target, track CTR, all from a single chat. Built for promo without the spam.</p>
+      <div class="features"><span>Scheduling</span><span>Targeting</span><span>Analytics</span><span>Multi-channel</span></div>
+      <div class="launch">Open in Telegram <span class="arrow">↗</span></div>
+    </a>
+    <a href="https://t.me/uncensoredcodnozbot" target="_blank" class="bot-card reveal">
+      <div class="bot-icon">
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M8 12 L20 6 L32 12 L32 26 L20 34 L8 26 Z"/>
+          <path d="M14 18 L20 14 L26 18 L26 24 L20 28 L14 24 Z" fill="currentColor" opacity=".5" stroke="none"/>
+          <path d="M20 14 L20 28 M14 18 L26 24 M26 18 L14 24" opacity=".6"/>
+        </svg>
+      </div>
+      <h4>Uncensored Codnoz</h4>
+      <div class="handle">@uncensoredcodnozbot</div>
+      <p>Uncensored AI assistant for power users — raw answers, raw outputs, no filter. Built on custom-tuned LLM endpoints for research & creativity.</p>
+      <div class="features"><span>AI chat</span><span>Image gen</span><span>No filter</span><span>Fast infer</span></div>
+      <div class="launch">Open in Telegram <span class="arrow">↗</span></div>
+    </a>
+  </div>
+</section>
+
+<!-- activity grid -->
+<section>
+  <div class="activity-wrap reveal">
+    <div class="activity-head">
+      <div>
+        <div class="section-label" style="margin-bottom:14px">// commit log · ethicalcodnoz</div>
+        <h3>418 commits across 12 repos in the last 12 months.</h3>
+      </div>
+      <div class="legend">
+        less <span class="sq"></span><span class="sq l1"></span><span class="sq l2"></span><span class="sq l3"></span><span class="sq l4"></span> more
+      </div>
+    </div>
+    <div class="activity-grid" id="actGrid"></div>
+    <div class="activity-foot">
+      <div><b>418</b> · commits this year</div>
+      <div><b>12</b> · active repos</div>
+      <div><b>43</b> · day longest streak</div>
+      <div><b>Today</b> · last push</div>
+    </div>
+  </div>
+</section>
+
+<!-- connect / contact -->
+<section id="contact">
+  <div class="cta reveal">
+    <h2>Need a dev?<br>Need a <em>hacker?</em></h2>
+    <p>Web apps, Telegram bots, automation, OSINT, security audits, CTF help — if it ships or breaks on a screen, I can do it. Pick a channel below and DM me.</p>
+    <div class="cta-row" style="margin-bottom:32px">
+      <a href="https://t.me/codnoz" target="_blank" class="btn btn-primary">Hire me · @codnoz on Telegram <span class="arrow">→</span></a>
+    </div>
+    <div class="socials">
+      <a href="https://t.me/codnoz" target="_blank" class="social-card">
+        <div class="social-ico tg-ico">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.479.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+        </div>
+        <div class="social-info">
+          <div class="social-label">Telegram</div>
+          <div class="social-handle">@codnoz</div>
+        </div>
+        <div class="social-arrow">↗</div>
+      </a>
+      <a href="https://x.com/EthicalCodnoz" target="_blank" class="social-card">
+        <div class="social-ico x-ico">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </div>
+        <div class="social-info">
+          <div class="social-label">X (Twitter)</div>
+          <div class="social-handle">@EthicalCodnoz</div>
+        </div>
+        <div class="social-arrow">↗</div>
+      </a>
+      <a href="https://github.com/ethicalcodnoz/ethicalcodnoz" target="_blank" class="social-card">
+        <div class="social-ico gh-ico">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+        </div>
+        <div class="social-info">
+          <div class="social-label">GitHub</div>
+          <div class="social-handle">@ethicalcodnoz</div>
+        </div>
+        <div class="social-arrow">↗</div>
+      </a>
+      <a href="https://instagram.com/ethicalcodnoz" target="_blank" class="social-card">
+        <div class="social-ico ig-ico">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+        </div>
+        <div class="social-info">
+          <div class="social-label">Instagram</div>
+          <div class="social-handle">@ethicalcodnoz</div>
+        </div>
+        <div class="social-arrow">↗</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- footer -->
+<footer>
+  <div class="foot">
+    <div class="foot-brand">
+      <div style="display:flex;align-items:center;gap:14px">
+        <img src="codnoz-logo.jpg" alt="codnoz" class="brand-logo" style="width:56px;height:56px">
+        <span style="font-family:'JetBrains Mono',monospace;font-weight:700;font-size:22px">ethical<span style="color:var(--green)">codnoz</span></span>
+      </div>
+      <p>17 y/o developer, ethical hacker & cyber security enthusiast. <em>Exploit. Explain. Educate.</em></p>
+      <a href="https://t.me/codnoz" target="_blank" class="btn btn-primary" style="margin-top:18px;width:fit-content">Hire me · @codnoz <span class="arrow">→</span></a>
+    </div>
+    <div>
+      <h5>Connect</h5>
+      <a href="https://t.me/codnoz" target="_blank" class="foot-link"><svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14" style="width:14px;height:14px;vertical-align:-2px;margin-right:6px"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.479.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>Telegram · @codnoz ↗</a>
+      <a href="https://x.com/EthicalCodnoz" target="_blank" class="foot-link"><svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14" style="width:14px;height:14px;vertical-align:-2px;margin-right:6px"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>X · @EthicalCodnoz ↗</a>
+      <a href="https://github.com/ethicalcodnoz/ethicalcodnoz" target="_blank" class="foot-link"><svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14" style="width:14px;height:14px;vertical-align:-2px;margin-right:6px"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub · @ethicalcodnoz ↗</a>
+      <a href="https://instagram.com/ethicalcodnoz" target="_blank" class="foot-link"><svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14" style="width:14px;height:14px;vertical-align:-2px;margin-right:6px"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>Instagram · @ethicalcodnoz ↗</a>
+    </div>
+    <div>
+      <h5>My Bots</h5>
+      <a href="https://t.me/devilpro_1osintbot" target="_blank">@devilpro_1osintbot ↗</a>
+      <a href="https://t.me/codnozadsbot" target="_blank">@codnozadsbot ↗</a>
+      <a href="https://t.me/uncensoredcodnozbot" target="_blank">@uncensoredcodnozbot ↗</a>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <div>© 2026 ETHICAL CODNOZ · EXPLOIT · EXPLAIN · EDUCATE</div>
+    <div>BUILT · BROKEN · REBUILT BY @CODNOZ</div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

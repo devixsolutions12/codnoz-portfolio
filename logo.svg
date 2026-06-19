@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 64" fill="none">
+  <!-- mark: angular C with notch + bracket -->
+  <g>
+    <!-- outer hex ring -->
+    <path d="M32 4 L56 18 L56 46 L32 60 L8 46 L8 18 Z" stroke="#ffffff" stroke-width="1.5" fill="none" opacity="0.25"/>
+    <!-- inner C -->
+    <path d="M44 22 L30 22 L24 28 L24 36 L30 42 L44 42" stroke="#ffffff" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter" fill="none"/>
+    <!-- accent dot -->
+    <rect x="42" y="30" width="6" height="4" fill="#ffffff"/>
+    <!-- corner brackets -->
+    <path d="M10 14 L10 10 L14 10 M50 10 L54 10 L54 14 M10 50 L10 54 L14 54 M50 54 L54 54 L54 50" stroke="#ffffff" stroke-width="1.2" opacity="0.5"/>
+  </g>
+  <!-- wordmark -->
+  <g transform="translate(74,0)" fill="#ffffff" font-family="'JetBrains Mono', monospace" font-weight="700" font-size="24" letter-spacing="0.5">
+    <text x="0" y="40">codnoz</text>
+  </g>
+  <!-- tagline strip -->
+  <g transform="translate(74,46)" fill="#7a7a7a" font-family="'JetBrains Mono', monospace" font-weight="500" font-size="7" letter-spacing="3">
+    <text x="0" y="8">SENIOR · ENGINEER</text>
+  </g>
+</svg>
